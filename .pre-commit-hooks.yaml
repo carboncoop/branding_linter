@@ -1,0 +1,6 @@
+
+- id: PowerShaper
+  name: PowerShaper
+  description: Warn about incorrect PowerShaper branding
+  entry: "Power Shaper"
+  language: pygrep
