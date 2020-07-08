@@ -1,6 +1,12 @@
 
 - id: PowerShaper
-  name: PowerShaper
+  name: PowerShaper Linter
   description: Warn about incorrect PowerShaper branding
-  entry: "Power Shaper|powershaper"
+  entry: "Power Shaper|Powershaper"
+  language: pygrep
+
+- id: CarbonCoop
+  name: Carbon Coop Linter
+  description: Warn about incorrect Carbon Coop branding
+  entry: "CarbonCoop|Carboncoop"
   language: pygrep
