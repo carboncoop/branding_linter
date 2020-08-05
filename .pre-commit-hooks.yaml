@@ -6,7 +6,7 @@
   language: pygrep
 
 - id: carbon_coop_lint
-  name: Carbon Coop Linter
-  description: Warn about incorrect Carbon Coop branding
-  entry: "CarbonCoop|Carboncoop"
+  name: Carbon Co-op Linter
+  description: Warn about incorrect Carbon Co-op branding
+  entry: "CarbonCoop|Carboncoop|Carbon Coop"
   language: pygrep
